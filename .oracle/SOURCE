@@ -1,0 +1,4 @@
+upstream: https://github.com/ruby-rdf/rdf
+commit: 8d79f7935980f75c72c6ad61e23ced92d8356043
+license: Unlicense
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
